@@ -5065,6 +5065,22 @@ executable program size.</p>
       </tags>
   </entry>
   <entry>
+    <title>Some Info about SUSE</title>
+    <url>/opensuse.html</url>
+    <content><![CDATA[<h1>zypper</h1>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="comment"># update all packages</span></span><br><span class="line"><span class="built_in">sudo</span> zypper refresh</span><br><span class="line"><span class="comment"># or sudo zypper ref</span></span><br><span class="line"><span class="built_in">sudo</span> zypper update</span><br><span class="line"><span class="comment"># or sudo zypper up</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># list repos</span></span><br><span class="line">zypper lr</span><br><span class="line"><span class="comment"># add a repo</span></span><br><span class="line"><span class="comment"># <span class="doctag">NOTE:</span> Leap 15.2 (EOL end of 2021) is kept as a historical example only.</span></span><br><span class="line"><span class="comment"># The classic Leap line ended at 15.6; the current release is openSUSE Leap 16.0.</span></span><br><span class="line"><span class="comment"># Aliyun&#x27;s openSUSE update mirror currently hosts up to leap/15.6</span></span><br><span class="line"><span class="comment"># (e.g. https://mirrors.aliyun.com/opensuse/update/leap/15.6/oss/); a leap/16.0</span></span><br><span class="line"><span class="comment"># path is not published there yet, so on Leap 16 use the official repos.</span></span><br><span class="line">zypper ar https://mirrors.aliyun.com/opensuse/update/leap/15.2/oss/ aliyun-suse-oss</span><br><span class="line"><span class="comment"># remove a repo</span></span><br><span class="line">zypper rr aliyun-suse-oss</span><br><span class="line"></span><br><span class="line"><span class="comment"># enable the first repo</span></span><br><span class="line">zypper mr <span class="attr">-e</span> 1</span><br><span class="line"><span class="comment"># disable the second repo</span></span><br><span class="line">zypper mr <span class="attr">-d</span> 2</span><br><span class="line"><span class="comment"># enable caching for all repos</span></span><br><span class="line">zypper mr <span class="attr">-ka</span></span><br><span class="line"><span class="comment"># disable caching for all repos</span></span><br><span class="line">zypper mr <span class="attr">-Ka</span></span><br><span class="line"><span class="comment"># disable gpg check for all repos</span></span><br><span class="line">zypper mr <span class="attr">-Ga</span></span><br></pre></td></tr></table></figure>
+<h2 id="zypper-some-directories-info">zypper some directories info</h2>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">/etc/zypp/zypper.conf</span><br><span class="line">/etc/zypp/locks</span><br><span class="line"></span><br><span class="line"># Directory containing repository definition (*.repo) files.</span><br><span class="line">/etc/zypp/repos.d</span><br><span class="line"></span><br><span class="line"># Directory containing service definition (*.service) files.</span><br><span class="line">/etc/zypp/services.d</span><br><span class="line"></span><br><span class="line"># System directory containing zypper extensions</span><br><span class="line">/usr/lib/zypper/commands</span><br><span class="line"></span><br><span class="line"># Directory for storing raw metadata contained in repositories.</span><br><span class="line">/var/cache/zypp/raw</span><br><span class="line"></span><br><span class="line"># Directory containing preparsed metadata in form of solv files.</span><br><span class="line">/var/cache/zypp/solv</span><br><span class="line"></span><br><span class="line"># If keeppackages property is set for a repository (see the modifyrepo command)</span><br><span class="line"># all the RPM file downloaded during installation will be kept here.</span><br><span class="line">/var/cache/zypp/packages</span><br><span class="line"></span><br><span class="line"># Installation history log.</span><br><span class="line">/var/log/zypp/history</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>linux</category>
+      </categories>
+      <tags>
+        <tag>linux</tag>
+        <tag>opensuse</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Override&amp;Overload in Java and Python</title>
     <url>/overload-override-in-java-python.html</url>
     <content><![CDATA[<h1>Override &amp; Overload in Java &amp; Python</h1>
@@ -6614,22 +6630,6 @@ aqua { color: aqua }
         <tag>music</tag>
         <tag>youtube</tag>
         <tag>video</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Some Info about SUSE</title>
-    <url>/opensuse.html</url>
-    <content><![CDATA[<h1>zypper</h1>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="comment"># update all packages</span></span><br><span class="line"><span class="built_in">sudo</span> zypper refresh</span><br><span class="line"><span class="comment"># or sudo zypper ref</span></span><br><span class="line"><span class="built_in">sudo</span> zypper update</span><br><span class="line"><span class="comment"># or sudo zypper up</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># list repos</span></span><br><span class="line">zypper lr</span><br><span class="line"><span class="comment"># add a repo</span></span><br><span class="line"><span class="comment"># <span class="doctag">NOTE:</span> Leap 15.2 (EOL end of 2021) is kept as a historical example only.</span></span><br><span class="line"><span class="comment"># The classic Leap line ended at 15.6; the current release is openSUSE Leap 16.0.</span></span><br><span class="line"><span class="comment"># Aliyun&#x27;s openSUSE update mirror currently hosts up to leap/15.6</span></span><br><span class="line"><span class="comment"># (e.g. https://mirrors.aliyun.com/opensuse/update/leap/15.6/oss/); a leap/16.0</span></span><br><span class="line"><span class="comment"># path is not published there yet, so on Leap 16 use the official repos.</span></span><br><span class="line">zypper ar https://mirrors.aliyun.com/opensuse/update/leap/15.2/oss/ aliyun-suse-oss</span><br><span class="line"><span class="comment"># remove a repo</span></span><br><span class="line">zypper rr aliyun-suse-oss</span><br><span class="line"></span><br><span class="line"><span class="comment"># enable the first repo</span></span><br><span class="line">zypper mr <span class="attr">-e</span> 1</span><br><span class="line"><span class="comment"># disable the second repo</span></span><br><span class="line">zypper mr <span class="attr">-d</span> 2</span><br><span class="line"><span class="comment"># enable caching for all repos</span></span><br><span class="line">zypper mr <span class="attr">-ka</span></span><br><span class="line"><span class="comment"># disable caching for all repos</span></span><br><span class="line">zypper mr <span class="attr">-Ka</span></span><br><span class="line"><span class="comment"># disable gpg check for all repos</span></span><br><span class="line">zypper mr <span class="attr">-Ga</span></span><br></pre></td></tr></table></figure>
-<h2 id="zypper-some-directories-info">zypper some directories info</h2>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">/etc/zypp/zypper.conf</span><br><span class="line">/etc/zypp/locks</span><br><span class="line"></span><br><span class="line"># Directory containing repository definition (*.repo) files.</span><br><span class="line">/etc/zypp/repos.d</span><br><span class="line"></span><br><span class="line"># Directory containing service definition (*.service) files.</span><br><span class="line">/etc/zypp/services.d</span><br><span class="line"></span><br><span class="line"># System directory containing zypper extensions</span><br><span class="line">/usr/lib/zypper/commands</span><br><span class="line"></span><br><span class="line"># Directory for storing raw metadata contained in repositories.</span><br><span class="line">/var/cache/zypp/raw</span><br><span class="line"></span><br><span class="line"># Directory containing preparsed metadata in form of solv files.</span><br><span class="line">/var/cache/zypp/solv</span><br><span class="line"></span><br><span class="line"># If keeppackages property is set for a repository (see the modifyrepo command)</span><br><span class="line"># all the RPM file downloaded during installation will be kept here.</span><br><span class="line">/var/cache/zypp/packages</span><br><span class="line"></span><br><span class="line"># Installation history log.</span><br><span class="line">/var/log/zypp/history</span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>linux</category>
-      </categories>
-      <tags>
-        <tag>linux</tag>
-        <tag>opensuse</tag>
       </tags>
   </entry>
 </search>

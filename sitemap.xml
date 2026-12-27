@@ -695,6 +695,15 @@
   </url>
   
   <url>
+    <loc>https://blog.yoooo.fun/opensuse.html</loc>
+    
+    <lastmod>2026-08-13</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.yoooo.fun/pick-douban.html</loc>
     
     <lastmod>2026-08-13</lastmod>
@@ -894,15 +903,6 @@
   
   <url>
     <loc>https://blog.yoooo.fun/youtube-most-30-viewed-music-videos.html</loc>
-    
-    <lastmod>2026-08-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yoooo.fun/opensuse.html</loc>
     
     <lastmod>2026-08-13</lastmod>
     
@@ -1919,6 +1919,13 @@
   </url>
   
   <url>
+    <loc>https://blog.yoooo.fun/tags/opensuse/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.yoooo.fun/tags/context-manager/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -2039,13 +2046,6 @@
   
   <url>
     <loc>https://blog.yoooo.fun/tags/video/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.yoooo.fun/tags/opensuse/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
